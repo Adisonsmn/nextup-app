@@ -1,0 +1,62 @@
+# JavaScript dependencies and generated frontend output
+node_modules/
+dist/
+build/
+.svelte-kit/
+.vite/
+.cache/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Rust and Tauri build output
+target/
+src-tauri/gen/schemas/
+
+# Local environment variables, credentials and signing material
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+credentials.json
+secrets.json
+secrets.local.*
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Local SQLite databases and sidecar files
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Local logs, temporary files and editor/Windows artifacts
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Source files, project configuration and package lockfiles remain trackable.
