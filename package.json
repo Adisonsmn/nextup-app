@@ -1,0 +1,31 @@
+{
+  "name": "nextup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "test": "node --experimental-strip-types --test \"tests/*.test.ts\"",
+    "build": "vite build",
+    "tauri": "tauri",
+    "lint": "prettier --check src tests && cargo fmt --manifest-path src-tauri/Cargo.toml --check && cargo clippy --release --manifest-path src-tauri/Cargo.toml --all-targets --features tauri/custom-protocol -- -D warnings",
+    "test:rust": "cargo test --release --manifest-path src-tauri/Cargo.toml --features tauri/custom-protocol",
+    "verify": "npm test && npm run check && npm run build && npm run lint && npm run test:rust"
+  },
+  "dependencies": {
+    "@lucide/svelte": "1.96.0",
+    "@tauri-apps/api": "2.13.0",
+    "svelte": "5.63.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@tauri-apps/cli": "2.13.1",
+    "@types/node": "24.19.2",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte-check": "4.8.2",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}

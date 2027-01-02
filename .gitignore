@@ -60,3 +60,6 @@ desktop.ini
 $RECYCLE.BIN/
 
 # Source files, project configuration and package lockfiles remain trackable.
+
+# Local visual companion state and browser session keys
+/.superpowers/brainstorm/

@@ -1,0 +1,331 @@
+.lab-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.lab-summary.metric-strip {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.lab-summary.metric-strip .metric-cell {
+  min-width: 0;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.lab-summary .lab-metric-unpaid {
+  background: var(--yellow);
+}
+
+.lab-summary .lab-metric-paid {
+  background: var(--green);
+}
+
+.lab-summary .lab-metric-total {
+  background: var(--lavender);
+}
+
+.lab-summary .metric-cell strong {
+  font-size: clamp(22px, 2.7vw, 34px);
+  font-weight: 850;
+  color: var(--ink);
+}
+
+.lab-summary .metric-cell span {
+  color: var(--ink);
+}
+
+.lab-summary span:last-child {
+  font-variant-numeric: tabular-nums;
+}
+.lab-overview.split-layout {
+  grid-template-columns: minmax(0, 1.45fr) minmax(290px, 1fr);
+}
+.lab-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.lab-overview .lab-next-session {
+  background: var(--green);
+}
+
+.lab-overview .lab-review-panel {
+  background: var(--lavender);
+}
+
+.lab-next-session p,
+.lab-review-panel p {
+  color: var(--ink);
+}
+
+.lab-payment-heading {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 14px 18px;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.lab-payment-heading.paid {
+  background: var(--green);
+}
+
+.lab-payment-heading .eyebrow {
+  color: var(--ink);
+}
+.lab-payment-total {
+  margin: 0;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 850;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.lab-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 2px solid var(--ink);
+  padding-top: 13px;
+}
+.lab-row-info {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 240px;
+}
+.lab-row-meta {
+  font-size: 13.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.lab-stat-list {
+  display: grid;
+}
+.lab-stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14.5px;
+}
+.lab-stat-row span {
+  color: var(--muted);
+}
+.lab-stat-row strong {
+  font-size: 16px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.lab-filters {
+  align-items: end;
+}
+.lab-filters label {
+  display: grid;
+  color: var(--muted);
+  font-size: 13.5px;
+  gap: 5px;
+}
+.lab-filters :is(input, select) {
+  color: var(--ink);
+  max-width: 100%;
+}
+.lab-bulk-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 4px;
+  background: var(--lavender);
+  border: 2px solid var(--ink);
+}
+.lab-selection-total {
+  font-size: 14px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.lab-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.lab-check input,
+.lab-session-main input[type='checkbox'],
+.payment-main input[type='checkbox'] {
+  height: 20px;
+  width: 20px;
+  accent-color: var(--ink);
+  flex: none;
+}
+.lab-session-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.lab-session-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+.lab-session-main p {
+  font-variant-numeric: tabular-nums;
+}
+.lab-session-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.lab-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  color: var(--ink);
+}
+.lab-badge-present,
+.lab-badge-paid {
+  background: var(--green);
+}
+.lab-badge-pending,
+.lab-badge-unpaid {
+  background: var(--yellow);
+}
+
+.lab-badge-upcoming,
+.lab-badge-covered-by-others {
+  background: var(--lavender);
+}
+.lab-badge-absent,
+.lab-badge-cancelled {
+  background: var(--pink);
+}
+.payment-list {
+  display: grid;
+  gap: 9px;
+}
+.payment-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 2px solid var(--ink);
+  padding: 13px 14px;
+  border-radius: 4px;
+  background: var(--panel);
+  transition: background-color 140ms ease;
+}
+
+.payment-row:has(input) {
+  cursor: pointer;
+}
+
+.payment-row:has(input):hover {
+  background: var(--yellow);
+}
+.payment-row.selected {
+  background: var(--lavender);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.payment-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+.payment-info {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.payment-info strong {
+  font-size: 15.5px;
+  color: var(--ink);
+}
+.payment-meta {
+  font-size: 13.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.payment-amount {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+}
+.lab-status {
+  color: var(--mint);
+  font-size: 14px;
+  font-weight: 600;
+}
+.lab-notice {
+  white-space: pre-wrap;
+  color: var(--coral);
+}
+@media (max-width: 1020px) {
+  .lab-overview.split-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-summary.metric-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .payment-row {
+    flex-wrap: wrap;
+  }
+  .payment-main {
+    flex: 1 1 180px;
+  }
+}
+
+@media (forced-colors: active) {
+  .lab-badge,
+  .lab-bulk-bar {
+    border-color: CanvasText;
+  }
+  .payment-row.selected {
+    border-color: Highlight;
+    outline: 1px solid Highlight;
+  }
+}

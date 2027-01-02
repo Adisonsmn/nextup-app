@@ -1,0 +1,46 @@
+{
+  "productName": "NextUp",
+  "version": "0.1.0",
+  "identifier": "com.adisonsmn.nextup",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "NextUp",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 420,
+        "minHeight": 540,
+        "decorations": false,
+        "shadow": true,
+        "backgroundColor": "#FFF9EA"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data: asset:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "skip"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}
