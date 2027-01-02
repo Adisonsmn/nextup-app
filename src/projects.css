@@ -23,7 +23,7 @@ a.panel.workspace-card,
 a.panel.workspace-card:hover {
   background: var(--yellow);
   border-color: var(--ink);
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 6px 6px 0 var(--black);
   transform: translate(-2px, -2px);
 }
 .workspace-card:hover h3 {

@@ -4,6 +4,10 @@ Catatan eksekusi persisten Main Agent. [ROADMAP.md](ROADMAP.md) adalah antrean f
 
 ## Checkpoint aktif
 
+2 Januari 2027 — Mode gelap setelah push cd5ec5f ke origin/nextup-development. Sakelar Dark mode tetap tersedia saat sidebar diciutkan. src/appearance.ts menginisialisasi src/theme.ts untuk kedua jendela. Preferensi lokal nextup.theme terpisah dari database dan backup. Jika penyimpanan tidak tersedia, perubahan hanya berlaku di memori jendela. Tes tema dan kontras gagal sebelum implementasi lalu lulus. Review independen lulus. npm run verify exit 0 (80 frontend, 25 Rust, Svelte, Vite, Prettier, rustfmt dan Clippy). QA Chrome dengan simulasi Tauri memeriksa reload dan sinkronisasi antarjendela. WebView2 dan instalasi interaktif belum diuji ulang. Warna awal native sebelum WebView termuat masih krem. Perubahan baru belum di-commit atau di-push.
+
+## Riwayat neo-brutalisme terang
+
 2 Januari 2027 — [Neo-brutalisme](superpowers/plans/2027-01-02-neo-brutalism.md) sesuai permintaan baru setelah Phase 10. Seluruh layar aplikasi, dialog, widget, startup, indikator dan grafik memakai palet terang. Perilaku bisnis dan penyimpanan tetap. Review independen menemukan masalah urutan CSS yang ditangani dengan memuat style.css sebelum komponen. QA Chrome dengan data sintetis dan mock Tauri memeriksa 14 tampilan pada 1280 dan 420 px serta widget 360 × 186. Filter sempit dan jarak Needs Attention diperbaiki. Screenshot berada di ss/neo-brutalism.
 
 Tes kontras baru gagal pada palet lama lalu lulus. Dua penyesuaian regresi Insights menangani warna tombol hapus dan border badge pada forced colors. npm run verify exit 0 dengan 76 tes frontend, 25 tes Rust, svelte-check, build, Prettier, cargo fmt dan Clippy. Setelah perapian CSS, frontend diuji kembali dan margin terakhir diperiksa dengan Prettier dan build Tauri. Instalasi dan interaksi native belum diuji ulang. Branch nextup-development tetap b8c272b tanpa staging, commit atau push.

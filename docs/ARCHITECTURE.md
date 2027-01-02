@@ -10,7 +10,7 @@ Phase 02. Stack disetujui. Aplikasi Windows menggunakan aset lokal dan CSP yang 
 | Backend aplikasi | Rust |
 | Frontend | Svelte 5 dan TypeScript |
 | Penyimpanan lokal | SQLite |
-| UI | Neo-brutalisme terang, kontrol aksesibel, teks Inggris |
+| UI | Neo-brutalisme terang dan gelap, kontrol aksesibel, teks Inggris |
 
 Gunakan npm ci dengan Node 24, lalu npm run tauri dev. Pemeriksaan frontend memakai npm test, npm run check, npm run lint dan npm run build. Jalankan cargo test --manifest-path src-tauri/Cargo.toml dan cargo fmt --manifest-path src-tauri/Cargo.toml --check untuk Rust. npm run tauri build menghasilkan paket Windows yang memerlukan WebView2 yang sudah terpasang. Pertahankan package-lock.json dan src-tauri/Cargo.lock.
 

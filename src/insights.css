@@ -217,7 +217,7 @@
 
 .insights-trend-fill {
   width: 100%;
-  background: var(--lavender);
+  background: var(--bright-purple);
   border-top: 2px solid var(--ink);
   min-height: 4px;
   transition: height 140ms ease;
@@ -276,12 +276,12 @@
 
 .insights-bar-fill {
   height: 100%;
-  background: var(--lavender);
+  background: var(--bright-purple);
   box-shadow: inset -2px 0 var(--ink);
 }
 
 .insights-grid > .insights-panel:nth-child(2) .insights-bar-fill {
-  background: var(--green);
+  background: var(--bright-green);
 }
 
 .insights-hourly {
@@ -313,17 +313,17 @@
 
 .insights-hour-fill {
   width: 100%;
-  background: var(--lavender);
+  background: var(--bright-purple);
   border-top: 2px solid var(--ink);
   min-height: 4px;
 }
 
 .insights-hour-item.peak .insights-hour-track {
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: 2px 2px 0 var(--black);
 }
 
 .insights-hour-item.peak .insights-hour-fill {
-  background: var(--yellow);
+  background: var(--bright-yellow);
 }
 
 .insights-hour-item.peak .insights-hour-label {

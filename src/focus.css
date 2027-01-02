@@ -42,13 +42,13 @@
   display: grid;
   width: min(100%, 280px);
   aspect-ratio: 1;
-  background: conic-gradient(var(--ink) var(--fill), var(--yellow) 0);
+  background: conic-gradient(#161616 var(--fill), var(--bright-yellow) 0);
   border: 2px solid var(--ink);
   border-radius: 50%;
   padding: 14px;
   margin: 6px auto;
   container-type: inline-size;
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 6px 6px 0 var(--black);
 }
 .focus-clock > div {
   border-radius: 50%;

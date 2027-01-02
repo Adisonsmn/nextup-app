@@ -1,5 +1,8 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte'
+  import Sun from '@lucide/svelte/icons/sun'
+  import Moon from '@lucide/svelte/icons/moon'
+  import { theme } from './appearance'
   import CalendarDays from '@lucide/svelte/icons/calendar-days'
   import ListChecks from '@lucide/svelte/icons/list-checks'
   import Folder from '@lucide/svelte/icons/folder'
@@ -167,6 +170,18 @@
     </div>
 
     <div class="titlebar-controls">
+      <button
+        type="button"
+        class="theme-switch"
+        role="switch"
+        aria-label="Dark mode"
+        aria-checked={$theme === 'dark'}
+        title={$theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+        onclick={theme.toggle}
+      >
+        <Sun size={15} aria-hidden="true" />
+        <Moon size={15} aria-hidden="true" />
+      </button>
       {#if controls.reminders.length > 0}
         <a class="titlebar-alert" href="#settings" title="View active reminders">
           {controls.reminders.length} reminder{controls.reminders.length === 1 ? '' : 's'}

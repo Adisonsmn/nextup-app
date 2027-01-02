@@ -1,3 +1,4 @@
+import './appearance'
 import { mount } from 'svelte'
 import { getCurrentWindow } from '@tauri-apps/api/window'
 import { initializeTimer, initializeBackgroundJobs, checkpoint, controls } from './runtime.svelte'

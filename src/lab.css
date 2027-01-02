@@ -81,7 +81,7 @@
   background: var(--yellow);
   border: 2px solid var(--ink);
   border-radius: 4px;
-  box-shadow: 3px 3px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--black);
 }
 
 .lab-payment-heading.paid {
@@ -261,7 +261,7 @@
 }
 .payment-row.selected {
   background: var(--lavender);
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: 2px 2px 0 var(--black);
 }
 .payment-main {
   display: flex;

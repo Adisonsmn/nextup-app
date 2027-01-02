@@ -102,7 +102,7 @@
     background: var(--panel);
     border: 2px solid var(--ink);
     border-radius: var(--radius-sm);
-    box-shadow: 3px 3px 0 var(--ink);
+    box-shadow: 3px 3px 0 var(--black);
     font-variant-numeric: tabular-nums;
     font-size: 38px;
     font-weight: 800;

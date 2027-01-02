@@ -11,7 +11,7 @@ Pengguna awal adalah mahasiswa yang menggunakan laptop Windows untuk tugas kulia
 ## Kebutuhan awal
 
 - Memberikan titik awal yang jelas untuk pekerjaan berikutnya dan akses mudah ke sumber daya terkait.
-- Mendukung penggunaan personal di desktop Windows dengan antarmuka neo-brutalisme terang dan kontrol yang aksesibel.
+- Mendukung penggunaan personal di desktop Windows dengan antarmuka neo-brutalisme terang maupun gelap dan kontrol yang aksesibel.
 - Seluruh teks UI berbahasa Inggris.
 - Menjaga data lokal, berfungsi offline, menggunakan sumber daya secukupnya, dan beroperasi tanpa layanan cloud wajib.
 - Versi pertama mencakup seluruh fitur hasil discovery. Pengembangan bertahap mengikuti dependensi di [ROADMAP.md](ROADMAP.md) tanpa rilis MVP terpisah. Kekurangan kecil selama pengembangan dapat dicatat dan diperbaiki sambil melanjutkan pekerjaan independen.
@@ -71,7 +71,7 @@ Nama proyek NextUp, masalah utama pengguna, fokus personal desktop Windows, dan 
 
 ## Dashboard dan alur kerja
 
-- Sidebar berkelompok dapat diperkecil. Today menjadi halaman utama, dengan akses ke Workspace, Productivity, Academic, Trash dan Settings. Gunakan latar krem, garis hitam, bayangan solid, tombol utama kuning, blok warna pastel dan ilustrasi kalender di Today. Prototipe lama adalah arsip.
+- Sidebar berkelompok dapat diperkecil. Today menjadi halaman utama, dengan akses ke Workspace, Productivity, Academic, Trash dan Settings. Sakelar Dark mode pada bilah judul menyimpan pilihan lokal untuk aplikasi dan widget. Tema terang menjadi bawaan dengan latar krem, garis hitam, bayangan solid, tombol utama kuning, blok warna pastel dan ilustrasi kalender di Today. Prototipe lama adalah arsip.
 
 - Balanced Dashboard mengutamakan rekomendasi dan alternatif, dilengkapi Quick Add, Quick Focus, ringkasan hari ini, pekerjaan terakhir, deadline dan jadwal mengajar terdekat.
 - Start Working membuka Task Workspace dengan next action, progres terakhir, resource, subtask, Start Focus opsional dan Mark Complete.

@@ -9,6 +9,12 @@
     -apple-system,
     sans-serif;
 
+  --bright-yellow: #ffda40;
+  --bright-green: #91edc4;
+  --bright-purple: #c4b5fd;
+  --bright-pink: #ffa9c6;
+  --black: #161616;
+  --placeholder: #62606a;
   --bg: #fff9ea;
   --ink: #161616;
   --yellow: #ffda40;
@@ -36,6 +42,32 @@
   background: var(--bg);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #14141b;
+  --rail: #1c1c26;
+  --panel: #252532;
+  --panel-2: #333247;
+  --panel-hover: #443862;
+  --ink: #fff9ea;
+  --muted: #e3deef;
+  --placeholder: #c6c1d6;
+  --yellow: #594311;
+  --green: #16483d;
+  --lavender: #463572;
+  --pink: #602943;
+  --line: #625f73;
+  --accent: #d3bfff;
+  --soft: #40355b;
+  --mint: #91edc4;
+  --coral: #ffafc1;
+  --amber: #ffda7a;
+  --black: #07070c;
+  --border: #c0bace;
+  --line-strong: #e1dced;
+  --shadow: 4px 4px 0 var(--black);
+  --shadow-dialog: 8px 8px 0 var(--black);
 }
 body,
 h1,
@@ -94,7 +126,7 @@ input[type='color'] {
 }
 input::placeholder,
 textarea::placeholder {
-  color: #62606a;
+  color: var(--placeholder);
 }
 button:disabled,
 select:disabled,
@@ -118,7 +150,7 @@ button,
   font-weight: 700;
 }
 :where(button, .outline) {
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: 2px 2px 0 var(--black);
 }
 :where(button:disabled, .titlebar-win, .segmented button, .brand button) {
   box-shadow: none;
@@ -202,7 +234,7 @@ svg {
   z-index: 40;
   height: var(--titlebar-h);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr);
   align-items: center;
   gap: 12px;
   padding-left: 14px;
@@ -257,7 +289,7 @@ svg {
   color: var(--muted);
   font-size: 12.5px;
   font-weight: 600;
-  max-width: 340px;
+  max-width: min(340px, 35vw);
 }
 .titlebar-pill:hover {
   background: var(--panel-2);
@@ -296,6 +328,42 @@ svg {
   border-radius: 50%;
   background: var(--mint);
   flex: none;
+}
+.theme-switch {
+  align-self: center;
+  position: relative;
+  flex: none;
+  padding: 0 4px;
+  margin-right: 12px;
+  width: 56px;
+  height: 26px;
+  gap: 12px;
+  color: var(--ink);
+  background: var(--panel);
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  isolation: isolate;
+}
+.theme-switch::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: 1px;
+  width: 22px;
+  height: 20px;
+  border-radius: 12px;
+  background: var(--bright-yellow);
+  transition: transform 140ms ease;
+}
+.theme-switch[aria-checked='true']::before {
+  transform: translateX(28px);
+  background: var(--bright-purple);
+}
+.theme-switch[aria-checked='true'] svg:last-child {
+  color: #161616;
+}
+.theme-switch:focus-visible {
+  outline-offset: 1px;
 }
 .titlebar-controls {
   display: flex;
@@ -379,7 +447,7 @@ header,
   border: 2px solid var(--ink);
   border-radius: 5px;
   padding: 4px;
-  box-shadow: 2px 2px var(--ink);
+  box-shadow: 2px 2px var(--black);
   transform: rotate(-6deg);
 }
 .brand button {
@@ -409,7 +477,7 @@ header,
   color: var(--ink);
   font-weight: 800;
   border-color: var(--ink);
-  box-shadow: 3px 3px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--black);
 }
 .group,
 .eyebrow {
@@ -585,7 +653,7 @@ a.panel {
   border-color: var(--line-strong);
   background: var(--lavender);
   border-width: 3px;
-  box-shadow: 5px 5px var(--ink);
+  box-shadow: 5px 5px var(--black);
 }
 .hero > svg {
   position: absolute;
@@ -699,6 +767,23 @@ dialog form {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--ink);
 }
+:root[data-theme='dark'] .titlebar {
+  background: var(--rail);
+}
+:root[data-theme='dark'] :is(.primary, .nav[aria-current]) {
+  background: var(--bright-yellow);
+  color: #161616;
+  border-color: var(--black);
+}
+:root[data-theme='dark'] .primary:enabled:hover {
+  background: var(--bright-green);
+}
+.hero > svg {
+  color: #161616;
+  --green: var(--bright-green);
+  --pink: var(--bright-pink);
+  --yellow: var(--bright-yellow);
+}
 @media (min-width: 761px) {
   .compact {
     grid-template-columns: 76px minmax(0, 1fr);
@@ -811,6 +896,10 @@ dialog form {
   }
 }
 @media (forced-colors: active) {
+  .theme-switch::before {
+    border: 2px solid Highlight;
+    box-sizing: border-box;
+  }
   .hero > svg {
     display: none;
   }

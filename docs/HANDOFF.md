@@ -1,8 +1,8 @@
 # NextUp | Handoff
 
-## 2 Januari 2027 — Neo-brutalisme
+## 2 Januari 2027 — Mode gelap
 
-Tema terang baru sudah diterapkan ke seluruh aplikasi, termasuk widget. Lihat D-010, [rencana](superpowers/plans/2027-01-02-neo-brutalism.md) dan PROGRESS. Verifikasi lulus dengan 76 tes frontend dan 25 tes Rust. QA visual memakai Chrome dengan simulasi Tauri dan data fiktif. Pengujian interaktif Windows masih terbuka. Screenshot dan prototipe lama tetap arsip.
+Sakelar Dark mode di bilah judul berfungsi di semua halaman. Tema terang tetap bawaan. localStorage menyimpan nextup.theme dan menyinkronkan jendela utama serta widget. Review lulus, npm run verify exit 0 dengan 80 tes frontend dan 25 tes Rust. QA Chrome menggunakan data fiktif dan simulasi Tauri. Lihat PROGRESS.
 
 ## Riwayat Phase 02–10
 
@@ -15,9 +15,9 @@ Tema terang baru sudah diterapkan ke seluruh aplikasi, termasuk widget. Lihat D-
 ## Git dan validasi
 
 - Root: `F:/Kuliah/Project/NextUp-Codex`.
-- Branch `nextup-development` tanpa upstream, baseline `b8c272b` dari `main`.
+- Branch `nextup-development` melacak `origin/nextup-development` di `cd5ec5f`.
 - Identitas lokal `Adisonsmn <140268974+Adisonsmn@users.noreply.github.com>`.
-- Perubahan Phase 01–10 masih belum di-commit (commit lokal dan push tidak diotorisasi).
+- Phase 01–10 dan tema terang sudah di-push. Mode gelap masih lokal.
 
 ## Berikutnya
 
